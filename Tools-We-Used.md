@@ -1,5 +1,26 @@
-For Phase I of the project, we generally hard-coded manually-collected data from twitch.tv and igdb.com. Specifically:
-* Twitch provided streamer information as well as live streams and videos.
-* IGDb (Internet Game Database) provided game information and images. 
+For Phase I of the project, much of our data was manually curated by the team. We collected information from twitch.tv and igdb.com and rendered that info in an original way. 
 
-Both sites provide API services, and in future phases of the project we will use those APIs to automatically populate the data on our pages. 
+# Data Sources
+* **[Twitch](https://twitch.tv):** 
+  * All streamer information, including text (like name and bio), live streams, and past videos.
+  * Information was manually collected. 
+* **[Twitch API documentation](https://dev.twitch.tv/docs/v5/guides/embed-video/):**
+  * Code for integrating videos, including live streams and past videos
+* **[IGDb (Internet Game Database)](https://www.igdb.com/):**
+  * Video game information, including text and images
+  * Genre information
+
+# UI
+* **HTML:** We used HTML to curate the content of our webpages. This was a new experience for all of us, but in the end we got the hang of it. 
+* **CSS:** We used CSS to lay out the content we'd created in HTML. CSS is a styling language that controls a page's layout and the styling of elements.
+* **Bootstrap:** We began to use Bootstrap for some of our pages, but by the time of the deadline, Bootstrap had been implemented only on our game instance pages.
+* **Javascript:** We used Javascript for more complicated functionality than HTML and CSS could provide; for example, our game instance pages have slideshows, which requires the use of Javascript. 
+* **W3Schools:** This isn't a language or a tool, but it was an important part of our process. [W3Schools is a website](https://www.w3schools.com/) that provided essential tutorials in HTML and CSS. We couldn't have done what we did without it. We also used W3School's CSS stylesheet to supplement our own work. 
+
+# Version Control
+* **Git:** We each used Git to pull files from and push files to our repo.
+
+# Hosting
+* **Github:** Github provided a repository that we filled up with HTML and CSS files. 
+* **Github Pages:** This hosting service allowed us to link our website with our Github repo, such that changes to the repo were immediately reflected in the website itself. That way, by pushing in Git, we could change our repo and our website at the same time. 
+* **Namecheap:** True to its name, this service freely provided us with a domain (www.streamersurf.me) where our website could live. 
