@@ -21,6 +21,9 @@ For Phase I of the project, much of our data was manually curated by the team. W
 * **Git:** We each used Git to pull files from and push files to our repo.
 
 # Hosting
-* **Github:** Github provided a repository that we filled up with HTML and CSS files. 
-* **Github Pages:** This hosting service allowed us to link our website with our Github repo, such that changes to the repo were immediately reflected in the website itself. That way, by pushing in Git, we could change our repo and our website at the same time. 
-* **Namecheap:** True to its name, this service freely provided us with a domain (www.streamersurf.me) where our website could live. 
+* **[Github](https://github.com/):** Github provided a repository that we filled up with HTML and CSS files. 
+* **[Github Pages](https://pages.github.com/):** This hosting service allowed us to link our website with our Github repo, such that changes to the repo were immediately reflected in the website itself. That way, by pushing in Git, we could change our repo and our website at the same time. 
+* **[Namecheap](https://nc.me/):** True to its name, this service freely provided us with a domain (www.streamersurf.me) where our website could live. 
+
+# Collaboration
+* **[Slack](https://slack.com/):** This tool allowed us to communicate in what was essentially a team-specific chat room. We used it mainly to schedule meeting times and provide quick updates on our pages' statuses. 
