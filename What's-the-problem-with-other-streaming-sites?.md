@@ -1,10 +1,10 @@
-The most prominent streaming site is [_Twitch_](https://www.twitch.tv/). For some of our data, _Twitch_ is both a source and a model for presentation. 
+The most prominent streaming site is [Twitch](https://www.twitch.tv/). For some of our data, Twitch is both a source and a model for presentation, as will be discussed in [Tools We Used](https://github.com/leosanchez16/cs329e-idb/wiki/Tools-We-Used).
 
-**However, there are some weaknesses in _Twitch_--most notably, the difficulty of making discoveries.**
+**However, Twitch has conspicuous weaknesses--most notably, the difficulty of making discoveries.**
 
-_Twitch_ only gives you three ways of finding games: by browsing the most popular games, by searching for a game title, or by searching for a streamer’s name. This is very limiting. It means that in order to make wholly new discoveries of games you’ve never heard of, you’re forced to rely on the following things:
-* what’s popular--leaving out awesome, non-crowd-pleasing games like _Bastion_;
-* what you know--useless for finding _new_ things;
-* what the people you respect happen to be into--helpful, but it narrows your horizons just the same.
+If you're looking for new games, Twitch only gives you two ways to do it: you can browse through popular games, or you can sift through a channel's past gameplay videos. This is very limiting, because each of these methods has problems:
+* **Popular isn't always right:** If you just sift through popular games, you're missing out on relatively little-known games like _Bastion_ that could totally thrill you.
+* **Others are defining your horizons:** If you look at various channels' streamed games, you're relying on _their_ breadth of experience to inform you, narrowing your horizons. 
 
-Our website offers vital improvements in this area. We will allow users to filter games by genre, by developer, and by other information. For more details, see Use Cases. 
+# How We're Different
+Our website makes vital improvements in the area of discovery. We will allow users to filter games by genre, by developer, and by other information. For more details, see [Streamer Surf Use Cases](https://github.com/leosanchez16/cs329e-idb/wiki/Streamer-Surf-use-cases). 
