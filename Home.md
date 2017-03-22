@@ -3,7 +3,7 @@ This wiki explains our website: its origin, its purpose, its method.
 
 Please use the links at right to navigate.
 
-# What's with the site's name?
+# What's in a name?
 We believe our website's name highlights its two most important features. 
 
 1. **"Streamer":** We enable users to stream live videos of gameplay as well as archived gameplay. We showcase numerous streamers of a diversity of skill levels, ensuring that users can go back and forth between videos their buddies have posted and videos of professional play like high-stakes tournaments. 
