@@ -1,2 +1,4 @@
 * [Home](https://github.com/leosanchez16/cs329e-idb/wiki)
-* [Introduction](https://github.com/leosanchez16/cs329e-idb/wiki/introduction)
+* Streamer Surf: An Overview
+  * What's in a Name? 
+  * Who's on Team Elemental Forces?
