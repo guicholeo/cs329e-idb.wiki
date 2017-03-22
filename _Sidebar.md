@@ -5,3 +5,4 @@
 * Introduction: Our Purpose
   * [What's the problem with other streaming sites?](https://github.com/leosanchez16/cs329e-idb/wiki/What's-the-problem-with-other-streaming-sites%3F)
   * [Streamer Surf use cases](https://github.com/leosanchez16/cs329e-idb/wiki/Streamer-Surf-use-cases)
+* [Tools We Used](https://github.com/leosanchez16/cs329e-idb/wiki/Tools-We-Used)
