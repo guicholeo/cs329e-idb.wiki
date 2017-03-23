@@ -1,6 +1,6 @@
 The following use cases predominantly describe functionality that we will implement in future phases; you'll notice their use of the future tense. We thought it important to give you a glimpse of where we're going, for two reasons:
 * Our Phase I site is simple and intuitive.
-* Our website's purpose and uniqueness lie in the area of discovery: discovery of games, discovery of streamers. Most of the functionality that will streamline that discovery will be implemented in future phases, e.g. integration with APIs. Thus, use cases in the future tense. 
+* Our website's purpose and uniqueness lie in the area of discovery: discovery of games, discovery of streamers. Most of the functionality that will streamline that discovery will be implemented in future phases, e.g. integration with APIs. Hence, use cases in the future tense. 
 
 # The Use Cases 
 
