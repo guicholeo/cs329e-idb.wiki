@@ -1,5 +1,5 @@
 # What's the problem with other streaming sites?
-The most prominent streaming site is [Twitch](https://www.twitch.tv/). For some of our data, Twitch is both a source and a model for presentation, as will be discussed in [Tools We Used](https://github.com/leosanchez16/cs329e-idb/wiki/Tools-We-Used).
+The most prominent streaming site is [Twitch](https://www.twitch.tv/). For some of our data, Twitch is both a source and a model for presentation, as will be discussed in [Our Tools](https://github.com/leosanchez16/cs329e-idb/wiki/Our-Tools).
 
 **However, Twitch has conspicuous weaknesses--most notably, the difficulty of making discoveries.**
 
