@@ -7,4 +7,5 @@ As you can see from any page on our website, each of these models is accessible 
 
 To understand the relationships between the models, reference the following diagram:
 
+<img src="https://github.com/leosanchez16/cs329e-idb/blob/master/modelDiagram%20(2).png?raw=true" alt="Model Diagram" style="width:200px;"/>
 ![Model Diagram](https://github.com/leosanchez16/cs329e-idb/blob/master/modelDiagram%20(2).png?raw=true)
