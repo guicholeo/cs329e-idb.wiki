@@ -1,6 +1,6 @@
-Our website's name is **Streamer Surf**.
+What's in a name?
 
-We believe that name highlights our website's two most important features:
+We believe the name **Streamer Surf** highlights our website's two most important features:
 
 1. **"Streamer":** We enable users to stream live videos of gameplay as well as archived gameplay. We showcase numerous streamers of a diversity of skill levels, ensuring that users can go back and forth between videos their buddies have posted and videos of professional play like high-stakes tournaments. 
 
