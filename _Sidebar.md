@@ -1,6 +1,6 @@
 * [Home](https://github.com/leosanchez16/cs329e-idb/wiki)
 * Streamer Surf: Who We Are
-  * [Our Name](https://github.com/leosanchez16/cs329e-idb/wiki/What's-in-a-Name%3F)
+  * [Our Name](https://github.com/leosanchez16/cs329e-idb/wiki/Our-Name)
   * [Our Team](https://github.com/leosanchez16/cs329e-idb/wiki/Our-Team)
 * Introduction: Our Purpose
   * [The Streamer Surf Difference](https://github.com/leosanchez16/cs329e-idb/wiki/How-Streamer-Surf-Is-Different)
