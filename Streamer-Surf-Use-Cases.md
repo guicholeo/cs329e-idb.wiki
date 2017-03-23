@@ -1,4 +1,8 @@
-For Phase I, our website is stripped-down and intuitive to navigate, not requiring use cases. Moreover, we don't currently offer many of the features that will eventually streamline discovery. The use cases described below deal more with where our website is going than where it is now. 
+The following use cases predominantly describe functionality that we will implement in future phases; you'll notice their use of the future tense. We thought it important to give you a glimpse of where we're going, for two reasons:
+* Our Phase I site is simple and intuitive.
+* Our website's purpose and uniqueness lie in the area of discovery: discovery of games, discovery of streamers. Most of the functionality that will streamline that discovery will be implemented in future phases, e.g. integration with APIs. Thus, use cases in the future tense. 
+
+# The Use Cases 
 
 ## Discovering Games in a Genre
 You’ve been playing the same world-building games your whole life: _Civilization_, _Minecraft_, _SimCity_. Time to find some new ones in the same genre. 
