@@ -5,5 +5,5 @@
 * Introduction: Our Purpose
   * [The Streamer Surf Difference](https://github.com/leosanchez16/cs329e-idb/wiki/The-Streamer-Surf-Difference)
   * [Streamer Surf Use Cases](https://github.com/leosanchez16/cs329e-idb/wiki/Streamer-Surf-use-cases)
-* [Our Structure](https://github.com/leosanchez16/cs329e-idb/wiki/How-Our-Website-Is-Structured)
+* [Our Structure](https://github.com/leosanchez16/cs329e-idb/wiki/Our-Structure)
 * [Our Tools](https://github.com/leosanchez16/cs329e-idb/wiki/Tools-We-Used)
