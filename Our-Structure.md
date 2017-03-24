@@ -8,3 +8,5 @@ As you can see from any page on our website, each of these models is accessible 
 To understand the relationships between the models, reference the following diagram:
 
 ![Model Diagram](https://github.com/leosanchez16/cs329e-idb/blob/master/modelDiagram%20(2).png?raw=true)
+
+![Bigger model diagram](cs329e-idb/modelDiagram resized.png)
