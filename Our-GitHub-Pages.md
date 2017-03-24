@@ -8,8 +8,8 @@ To enable GitHub Pages on our repo, we followed these steps:
 1. Navigated to **NameCheap**, a DNS provider.
 2. Registered the domain name **streamersurf.me**.
 3. Configured our domain on **NameCheap** such that it used "streamersurf.me" as its CNAME and the two following IP addresses:
-  * 192.30.252.153
-  * 192.30.252.154
+    * 192.30.252.153
+    * 192.30.252.154
 
 **Part Three: Making the Connection**
 1. Returned to **GitHub** on our repo's **Settings** page and entered "streamersurf.me" in the **Custom domain** field.
