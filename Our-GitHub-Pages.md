@@ -1,4 +1,5 @@
 To enable GitHub Pages on our repo, we followed these steps:
+
 **Part One: Enabling in GitHub**
 1. From the repo's main page, clicked **Settings**.
 2. In the **Settings** screen, scrolled down to the module entitled **GitHub Pages**.
