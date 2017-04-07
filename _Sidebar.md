@@ -7,3 +7,4 @@
   * [Streamer Surf Use Cases](https://github.com/leosanchez16/cs329e-idb/wiki/Streamer-Surf-use-cases)
 * [Our Structure](https://github.com/leosanchez16/cs329e-idb/wiki/Our-Structure)
 * [Our Tools](https://github.com/leosanchez16/cs329e-idb/wiki/Our-Tools)
+* [Improvements from Phase I to Phase II](https://github.com/leosanchez16/cs329e-idb/wiki/Improvements-from-Phase-I-to-Phase-II)
