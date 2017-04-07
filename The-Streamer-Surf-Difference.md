@@ -8,4 +8,4 @@ If you're looking for new games, Twitch only gives you two ways to do it: you ca
 * **Others are defining your horizons:** If you look at various channels' streamed games, you're relying on _their_ breadth of experience to inform you, narrowing your horizons. 
 
 # How is Streamer Surf different?
-Our website makes vital improvements in the area of discovery. We will allow users to filter games by genre, by developer, and by other information. For more details, see [Streamer Surf Use Cases](https://github.com/leosanchez16/cs329e-idb/wiki/Streamer-Surf-use-cases). 
+Our website makes vital improvements in the area of discovery. As of Phase II, we allow users to filter games by genre, rating, and studio. For more details, see [Streamer Surf Use Cases](https://github.com/leosanchez16/cs329e-idb/wiki/Streamer-Surf-use-cases). 
