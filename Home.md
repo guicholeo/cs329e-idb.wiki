@@ -3,4 +3,4 @@ This wiki explains our website: its origin, its purpose, its method.
 
 Please use the links at right to navigate.
 
-Word Count: 1000+
+Word Count: 1500+
