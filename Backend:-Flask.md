@@ -10,12 +10,10 @@ To restructure our backend using Flask, we followed these steps:
 
 **PART TWO: ESTABLISH A VIRTUAL ENVIRONMENT**
 
-Using a virtual environment allowed us to safely use Flask without worrying about interrupting our personal computers' Python installations. This step can be broken down into three parts, each of which takes place in Terminal.
+Using a virtual environment allowed us to test the links between our pages without pushing onto our actual website. There were three simple steps here:
 
 **2. Install the virtual environment.** In Terminal, we entered `pip install virtualenv`.
 
 **3. Create the virtual environment inside a cloned copy of the repo.** In Terminal, we first entered `cd cs329e-idb`, and then `virtualenv venv`.
 
 **4. Activate the virtual environment.** In Terminal, we entered `source venv/bin/activate`.  
-
-
