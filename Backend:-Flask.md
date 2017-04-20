@@ -4,7 +4,7 @@ The upside of Flask, when used as intended, is that it allows you to create a dy
 
 The following section shows how we set up and used Flask to test our project. 
 
-# Getting Started
+## Getting Started
 
 ###Part One: Restructure the Repo
 
@@ -22,7 +22,7 @@ Using a virtual environment allowed us to test the links between our pages witho
 
 Like all Python packages, Flask is installed through Terminal using the `pip` command: `pip install flask`.
 
-# Using Flask: app.py
+## Using Flask: app.py
 The file app.py is the core of Flask in our project: it's what routes a given URL to a certain page. Recall that, because our pages were static HTML, we didn't use Flask in the typical way. The section below shows both the ideal use of Flask and our use. 
 
 ### In a Perfect World: How to Use Flask
