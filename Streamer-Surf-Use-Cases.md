@@ -1,4 +1,4 @@
-Our website's purpose and uniqueness lie in the area of discovery: discovery of games, discovery of streamers, and even of genres. With Phase II, we have released many of the features that will allow that. 
+Our website's purpose and uniqueness lie in the area of discovery: discovery of games, discovery of streamers, and even of genres. With Phase II, we released many of the features that will allow that. 
 
 # The Use Cases 
 
