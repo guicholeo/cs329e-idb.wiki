@@ -33,7 +33,11 @@ For most applications (the kind using API/DB calls rather than hard-coded HTML--
       data = getData("game", gameName)
       return render_template('game_page.html', data = data)
 
-In the code above, the decorator (`@app.route(/game/<gameName>)`) ensures that this particular function will always be called when the user accesses a navigates to a game URL. You can also see that within the function (in line 3, `data = getData("game", gameName)`), the variable `data` is set to the result of `getData`, which takes two arguments; the first argument is the type of API call or DB lookup it should make, and the second is the record it should search for. `data` would thus be set to contain all the information the page would contain. Line 4 simply passes that data to a single template file. 
+In the code above, the decorator (`@app.route(/game/<gameName>)`) ensures that this particular function will always be called when the user accesses a navigates to a game URL. 
+
+You can also see that within the function (in line 3, `data = getData("game", gameName)`), the variable `data` is set to the result of `getData` (which would be a custom function), which takes two arguments; the first argument is the type of API call or DB lookup it should make, and the second is the record it should search for. `data` would thus be set to contain all the information the page would contain. 
+
+Line 4 simply passes that data to a single template file. 
 
 ### In the RL: How _We_ Used Flask
 Instead of having a single function for a type of page (e.g. game instance, as above), we had a function for every possible page. This looks like the following:
