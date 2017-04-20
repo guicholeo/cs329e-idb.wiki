@@ -6,8 +6,9 @@ To restructure our backend using Flask, we followed these steps:
 
 **1. Restructure the repo.** Our main folder had previously consisted of several folders and a bunch of loose files. It now consists of two folders: Templates, which stores our hard-coded HTML pages; and Static, which holds our supplementary files like images, Javascript, and CSS. 
 
-**2. Install, create, and activate a virtual environment.** Using a virtual environment allowed us to safely use Flask without worrying about interrupting our personal computers' Python installations. This step can be broken down into three parts, each of which takes place in Terminal:
-    a. Install the virtual environment, using `pip install virtualenv`
-    b. Create the virtual environment inside our cloned copy of the repo, using `cd cs329e-idb` followed by `virtual env`
-    c. Activate the virtual environment, using `source venv/bin/activate`
+**2. Install, create, and activate a virtual environment.** Using a virtual environment allowed us to safely use Flask without worrying about interrupting our personal computers' Python installations. This step can be broken down into three parts, each of which takes place in Terminal:  
+    a. Install the virtual environment, using `pip install virtualenv`  
+    b. Create the virtual environment inside our cloned copy of the repo, using `cd cs329e-idb` followed by `virtual env` 
+    c. Activate the virtual environment, using `source venv/bin/activate`  
+
 
