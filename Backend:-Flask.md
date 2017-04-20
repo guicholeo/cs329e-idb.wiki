@@ -6,11 +6,11 @@ The following section shows how we set up and used Flask to test our project.
 
 ## Getting Started
 
-###Part One: Restructure the Repo
+### Part One: Restructure the Repo
 
 Our main folder had previously consisted of several folders and a bunch of loose files. It now consists of two folders: Templates, which stores our hard-coded HTML pages; and Static, which holds our supplementary files like images, Javascript, and CSS. In the main repo, we would put our app.py file, which would eventually be used to route information to the website. 
 
-###Part Two: Establish a Virtual Environment
+### Part Two: Establish a Virtual Environment
 
 Using a virtual environment allowed us to test the links between our pages without pushing onto our actual website. There were three simple steps here:
 
@@ -18,7 +18,7 @@ Using a virtual environment allowed us to test the links between our pages witho
 2. Create the virtual environment inside a cloned copy of the repo. In Terminal, we first entered `cd cs329e-idb`, and then `virtualenv venv`.
 3. Activate the virtual environment. In Terminal, we entered `source venv/bin/activate`.  
 
-###Part Three: Install Flask within the Virtual Environment
+### Part Three: Install Flask within the Virtual Environment
 
 Like all Python packages, Flask is installed through Terminal using the `pip` command: `pip install flask`.
 
