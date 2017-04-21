@@ -19,11 +19,11 @@ Though we had originally intended to populate our website dynamically using the 
 * **W3Schools:** This isn't a language or a tool, but it was an important part of our process. [W3Schools is a website](https://www.w3schools.com/) that provided essential tutorials in HTML and CSS. We couldn't have done what we did without it. We also used W3School's CSS stylesheet to supplement our own work. 
 
 # Back-End
-* **Flask:** Flask is a Python package that facilitates routing for webpages. When a user clicks a link and the URL changes, a function is called that pulls up a certain page. This is more useful for dynamic websites than static ones like ours, but we had fun messing with it YOLO. 
+* **Flask:** Flask is a Python package that facilitates routing for webpages. When a user clicks a link and the URL changes, a function is called that pulls up a certain page. This is more useful for dynamic websites than static ones like ours, but we had fun messing with it. 
 
 # Hosting
 * **[Github](https://github.com/):** Github provided a repository that we filled up with all of our website's files. When you run the website, it bases its content off of what's in the repo.
-* **[Digital Ocean](https://www.digitalocean.com/):** This hosting service allowed us to link our website with our Github repo, such that changes to the repo were immediately reflected in the website itself. That way, by pushing in Git, we could change our repo and our website at the same time. 
+* **[Digital Ocean](https://www.digitalocean.com/):** This hosting service was more complicated than GitHub Pages, which we had used previously, but setting it up was an eye-opening experience in the complexity of URLs, IP addresses, and DNSs. One of its main advantages, we found, was that we were able to update our GitHub repo however much we wanted, and until we cloned the repo to our Digital Ocean server, the changes wouldn't show up on our publicly-facing website. 
 * **[Namecheap](https://nc.me/):** True to its name, this service freely provided us with a domain (www.streamersurf.me) where our website could live. 
 
 # Version Control
