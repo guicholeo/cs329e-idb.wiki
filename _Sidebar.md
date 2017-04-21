@@ -12,3 +12,4 @@
   * [Phase II to Phase III](https://github.com/leosanchez16/cs329e-idb/wiki/Phase-II-to-Phase-III)
     * [Backend: Flask](https://github.com/leosanchez16/cs329e-idb/wiki/Backend:-Flask)
     * [Backend: Digital Ocean](https://github.com/leosanchez16/cs329e-idb/wiki/Backend:-Digital-Ocean)
+* [User Stories] (https://github.com/leosanchez16/cs329e-idb/wiki/User-Stories)
